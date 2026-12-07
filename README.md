@@ -1,5 +1,3 @@
-<!-- Replace every DilshadCloudanalogy with your GitHub username -->
-
 <h1 align="center">Hey, I'm Dilshad Ahmad 👋</h1>
 
 <p align="center">
@@ -19,14 +17,10 @@ const dilshad: Engineer = {
   name: "Dilshad Ahmad",
   role: "Assistant Lead · Full-Stack Developer",
   experience: "6+ years",
-  domains: ["Fintech", "HealthTech", "Streaming", "Family & child-support apps", "HR tools"],
-  frontend: ["Next.js", "React", "TypeScript", "Ant Design"],
-  backend: ["Node.js", "NestJS", "Express", "AdonisJS", "Hasura GraphQL", "WebSockets"],
-  data: ["PostgreSQL", "MongoDB", "MySQL", "Snowflake"],
-  orms: ["Drizzle", "Prisma", "TypeORM"],
-  cloud: ["AWS EC2", "S3", "Lambda", "SES", "Elastic Beanstalk", "ELB", "MediaConvert", "Docker"],
-  currentlyBuilding: "Novio — credit cards & loans for Indian consumers",
-  askMeAbout: ["Payment & banking integrations", "Hasura + Postgres", "System design", "Leading teams"],
+  domains: ["Fintech", "HealthTech", "Streaming", "HR tools"],
+  backend: ["Node.js", "NestJS", "AdonisJS", "Hasura GraphQL"],
+  cloud: ["EC2", "S3", "Lambda", "SES", "Docker"],
+  currentlyBuilding: "Novio — credit cards & loans",
 };
 ```
 
@@ -80,16 +74,16 @@ const dilshad: Engineer = {
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=DilshadCloudanalogy&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DilshadCloudanalogy&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+  <img width="95%" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" />
+</p>
+
+<p align="center">
+  <img height="180" src="./profile-summary-card-output/tokyonight/3-stats.svg" />
+  <img height="180" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=DilshadCloudanalogy&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=DilshadCloudanalogy&theme=tokyo-night&hide_border=true&area=true" />
 </p>
 
 ## 🐍 Contribution Snake
