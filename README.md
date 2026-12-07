@@ -12,18 +12,6 @@
 
 ---
 
-```ts
-const dilshad: Engineer = {
-  name: "Dilshad Ahmad",
-  role: "Assistant Lead · Full-Stack Developer",
-  experience: "6+ years",
-  domains: ["Fintech", "HealthTech", "Streaming", "HR tools"],
-  backend: ["Node.js", "NestJS", "AdonisJS", "Hasura GraphQL"],
-  cloud: ["EC2", "S3", "Lambda", "SES", "Docker"],
-  currentlyBuilding: "Novio — credit cards & loans",
-};
-```
-
 ## 🛠️ Tech Stack
 
 <p align="center">
